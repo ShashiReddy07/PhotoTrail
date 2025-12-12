@@ -1,0 +1,42 @@
+/* styles.css — PhotoTrail demo */
+:root{
+  --bg:#fffaf6; --card:#ffffff; --accent:#b13b8a; --muted:#6b7280; --maxw:1100px;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#2b1b2f}
+.header{padding:18px 16px;background:linear-gradient(90deg,#fff0f6,#ffffff);text-align:center}
+.header h1{margin:0;font-size:1.6rem}
+.tag{margin:6px 0 0;color:var(--muted)}
+.container{max-width:var(--maxw);margin:18px auto;padding:0 16px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+.controls input, .controls select{padding:8px;border:1px solid #f3e6ef;border-radius:6px;min-width:180px}
+.btn{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+.btn.secondary{background:#fff;color:var(--accent);border:1px solid #f1d7ea}
+.content{display:grid;grid-template-columns:1fr 420px;gap:16px}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--card);padding:12px;border-radius:8px;border:1px solid #f6eaf0;cursor:pointer;display:flex;gap:12px}
+.card img{width:96px;height:64px;object-fit:cover;border-radius:6px}
+.card h4{margin:0 0 6px;font-size:1rem}
+.muted{color:var(--muted);font-size:0.9rem}
+.panel{background:var(--card);padding:12px;border-radius:8px;border:1px solid #f6eaf0;min-height:300px}
+.photos{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.photoThumb{width:100px;height:70px;object-fit:cover;border-radius:6px;border:1px solid #efe0eb}
+.meta{font-size:0.9rem;color:var(--muted);margin-top:6px}
+
+/* modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(12,6,8,0.35)}
+.modal.hidden{display:none}
+.modal-content{background:var(--card);padding:16px;border-radius:10px;max-width:720px;width:94%;position:relative;border:1px solid #f6eaf0}
+.close{position:absolute;right:8px;top:8px;background:none;border:none;font-size:18px;cursor:pointer}
+
+.form-row{display:flex;gap:8px;flex-wrap:wrap}
+.form-row input[type="text"], .form-row input[type="datetime-local"], .form-row input[type="file"], .form-row textarea{flex:1;padding:8px;border:1px solid #f3e6ef;border-radius:6px}
+
+.footer{text-align:center;padding:12px;font-size:0.9rem;color:var(--muted);margin-top:18px}
+
+/* responsive */
+@media (max-width:940px){
+  .content{grid-template-columns:1fr}
+  .panel{order:2}
+}

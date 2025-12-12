@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PhotoTrail — Travel Stories & Maps</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>PhotoTrail</h1>
+    <p class="tag">Document your journeys — photos, maps & stories</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="searchBox" placeholder="Search by location, title or tag..." />
+      <select id="filterSelect"><option value="">All Themes</option></select>
+      <button id="clearBtn" class="btn">Clear</button>
+      <button id="createBtn" class="btn secondary">Create Story</button>
+    </section>
+
+    <section class="content">
+      <aside class="list" id="storyList" aria-label="Stories list">
+        <!-- story cards -->
+      </aside>
+
+      <section class="panel" id="rightPanel">
+        <div id="details">
+          <h2>Story Preview</h2>
+          <p class="muted">Select a story to view photos, captions and tagged locations.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
